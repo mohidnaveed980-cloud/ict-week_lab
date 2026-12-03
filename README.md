@@ -12,3 +12,11 @@ My name is Muhammad Farhan.
 ##About this Repository
 
 This repository contains my ICT Week Lab assignment 
+
+
+##My Learning goals
+
+-Learn Github basics 
+-Understand version control 
+-Practice Cybersecurity skills
+
