@@ -20,3 +20,9 @@ This repository contains my ICT Week Lab assignment
 -Understand version control 
 -Practice Cybersecurity skills
 
+##Repository details 
+
+-Repository Name : ict-weel-lab
+-Assignment: Mid-Term Assignment No 01
+-Semester : 1
+
