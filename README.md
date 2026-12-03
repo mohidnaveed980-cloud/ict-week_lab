@@ -25,4 +25,10 @@ This repository contains my ICT Week Lab assignment
 -Repository Name : ict-weel-lab
 -Assignment: Mid-Term Assignment No 01
 -Semester : 1
+##Branch Practice
+
+This section was added using my first branch.
+
+
+
 
