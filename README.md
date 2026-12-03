@@ -1,0 +1,14 @@
+# About Me
+
+My name is Muhammad Farhan.
+
+##Course information
+
+-Course: Cybersecurity
+-Course Code:ITEC411
+-University : Minhaj University Lahore
+
+
+##About this Repository
+
+This repository contains my ICT Week Lab assignment 
